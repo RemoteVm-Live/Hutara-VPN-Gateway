@@ -35,7 +35,9 @@ Until an officially supported and authorized provider interface is established, 
 
 ## Documents
 
+- [Phase 0 research index](docs/phase-0/README.md)
 - [Phase 0 report](docs/phase-0/PHASE-0-REPORT.md)
+- [Windows networking research](docs/phase-0/WINDOWS-NETWORKING-RESEARCH.md)
 - [Threat model](docs/security/THREAT-MODEL.md)
 - [Architecture decisions](docs/adr/README.md)
 - [Development roadmap](docs/ROADMAP.md)
